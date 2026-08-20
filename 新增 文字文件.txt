@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的影片播放站</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+        video {
+            width: 100%;
+            height: 100%;
+            object-fit: contain; /* 確保影片完整顯示不被裁切 */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 請將下面的 src 更換為你的影片直鏈網址 -->
+    <video 
+        src="https://drive.google.com/file/d/1ipGsfRTxGTjxDkIIEjfHOwmCX6g_4PQh/view?usp=sharing" 
+        controls 
+        autoplay 
+        muted 
+        playsinline>
+        您的瀏覽器不支援此影片播放。
+    </video>
+
+</body>
+</html>
